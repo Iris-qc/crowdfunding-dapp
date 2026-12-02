@@ -1,0 +1,125 @@
+{
+  "command": "npm run experiment",
+  "method": "真实 Crowdfunding 合约，仅链上执行 C 组，A/B 来自整数公式",
+  "results": [
+    {
+      "yes": 60,
+      "no": 20,
+      "abstain": 20,
+      "simulated": [
+        true,
+        true,
+        true
+      ],
+      "thresholds": [
+        true,
+        true,
+        true
+      ],
+      "approved": true,
+      "gasUsed": 109870
+    },
+    {
+      "yes": 51,
+      "no": 49,
+      "abstain": 0,
+      "simulated": [
+        true,
+        true,
+        true
+      ],
+      "thresholds": [
+        true,
+        true,
+        true
+      ],
+      "approved": true,
+      "gasUsed": 109870
+    },
+    {
+      "yes": 40,
+      "no": 10,
+      "abstain": 50,
+      "simulated": [
+        false,
+        true,
+        true
+      ],
+      "thresholds": [
+        true,
+        true,
+        true
+      ],
+      "approved": true,
+      "gasUsed": 109870
+    },
+    {
+      "yes": 30,
+      "no": 20,
+      "abstain": 50,
+      "simulated": [
+        false,
+        true,
+        false
+      ],
+      "thresholds": [
+        true,
+        true,
+        false
+      ],
+      "approved": false,
+      "gasUsed": 68246
+    },
+    {
+      "yes": 40,
+      "no": 0,
+      "abstain": 60,
+      "simulated": [
+        false,
+        false,
+        false
+      ],
+      "thresholds": [
+        false,
+        true,
+        true
+      ],
+      "approved": false,
+      "gasUsed": 68236
+    },
+    {
+      "yes": 45,
+      "no": 50,
+      "abstain": 5,
+      "simulated": [
+        false,
+        false,
+        false
+      ],
+      "thresholds": [
+        true,
+        false,
+        true
+      ],
+      "approved": false,
+      "gasUsed": 68241
+    },
+    {
+      "yes": 26,
+      "no": 24,
+      "abstain": 50,
+      "simulated": [
+        false,
+        true,
+        false
+      ],
+      "thresholds": [
+        true,
+        true,
+        false
+      ],
+      "approved": false,
+      "gasUsed": 68246
+    }
+  ]
+}

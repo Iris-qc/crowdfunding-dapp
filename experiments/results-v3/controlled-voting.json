@@ -1,0 +1,3315 @@
+{
+  "seeds": [
+    20261202,
+    21876541,
+    8467703
+  ],
+  "perSeed": 1000,
+  "sampleCount": 18000,
+  "groups": [
+    {
+      "id": "balanced",
+      "name": "均匀基线",
+      "top": 500,
+      "turnout": 0.7,
+      "goodAccuracy": 0.8,
+      "badAccuracy": 0.8,
+      "parent": null,
+      "weights": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 924,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 576,
+          "fpAmount": 0,
+          "fnAmount": 6065,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.616,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 1461,
+          "TN": 1497,
+          "FP": 3,
+          "FN": 39,
+          "fpAmount": 31,
+          "fnAmount": 376,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.974,
+          "unreasonableApproval": 0.002,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1411,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 89,
+          "fpAmount": 13,
+          "fnAmount": 848,
+          "extraGood": 50,
+          "extraBad": 1,
+          "reasonableApproval": 0.9406666666666667,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 50,
+          "bad": 1,
+          "goodAmount": 472,
+          "badAmount": 18
+        },
+        "C_minus_A": {
+          "good": 487,
+          "bad": 2,
+          "goodAmount": 5217,
+          "badAmount": 13
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": [
+            243.5,
+            null
+          ]
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            50
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            50,
+            243.5
+          ]
+        }
+      ],
+      "observedTurnout": 0.6980833333333333,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 302,
+              "TN": 500,
+              "FP": 0,
+              "FN": 198,
+              "fpAmount": 0,
+              "fnAmount": 2028,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.604,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 485,
+              "TN": 500,
+              "FP": 0,
+              "FN": 15,
+              "fpAmount": 0,
+              "fnAmount": 106,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.97,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 472,
+              "TN": 500,
+              "FP": 0,
+              "FN": 28,
+              "fpAmount": 0,
+              "fnAmount": 257,
+              "extraGood": 13,
+              "extraBad": 0,
+              "reasonableApproval": 0.944,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 13,
+              "bad": 0,
+              "goodAmount": 151,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 170,
+              "bad": 0,
+              "goodAmount": 1771,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                null
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 308,
+              "TN": 500,
+              "FP": 0,
+              "FN": 192,
+              "fpAmount": 0,
+              "fnAmount": 2075,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.616,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 486,
+              "TN": 498,
+              "FP": 2,
+              "FN": 14,
+              "fpAmount": 24,
+              "fnAmount": 168,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.972,
+              "unreasonableApproval": 0.004,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 470,
+              "TN": 499,
+              "FP": 1,
+              "FN": 30,
+              "fpAmount": 6,
+              "fnAmount": 323,
+              "extraGood": 16,
+              "extraBad": 1,
+              "reasonableApproval": 0.94,
+              "unreasonableApproval": 0.002,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 16,
+              "bad": 1,
+              "goodAmount": 155,
+              "badAmount": 18
+            },
+            "C_minus_A": {
+              "good": 162,
+              "bad": 1,
+              "goodAmount": 1752,
+              "badAmount": 6
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                162,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                16,
+                162
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 314,
+              "TN": 500,
+              "FP": 0,
+              "FN": 186,
+              "fpAmount": 0,
+              "fnAmount": 1962,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.628,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 490,
+              "TN": 499,
+              "FP": 1,
+              "FN": 10,
+              "fpAmount": 7,
+              "fnAmount": 102,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.98,
+              "unreasonableApproval": 0.002,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 469,
+              "TN": 499,
+              "FP": 1,
+              "FN": 31,
+              "fpAmount": 7,
+              "fnAmount": 268,
+              "extraGood": 21,
+              "extraBad": 0,
+              "reasonableApproval": 0.938,
+              "unreasonableApproval": 0.002,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 21,
+              "bad": 0,
+              "goodAmount": 166,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 155,
+              "bad": 1,
+              "goodAmount": 1694,
+              "badAmount": 7
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                176,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                176
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 1461,
+          "TN": 1497,
+          "FP": 3,
+          "FN": 39,
+          "fpAmount": 31,
+          "fnAmount": 376,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.974,
+          "unreasonableApproval": 0.002,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 1450,
+          "TN": 1497,
+          "FP": 3,
+          "FN": 50,
+          "fpAmount": 31,
+          "fnAmount": 519,
+          "extraGood": 11,
+          "extraBad": 0,
+          "reasonableApproval": 0.9666666666666667,
+          "unreasonableApproval": 0.002,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1411,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 89,
+          "fpAmount": 13,
+          "fnAmount": 848,
+          "extraGood": 50,
+          "extraBad": 1,
+          "reasonableApproval": 0.9406666666666667,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 1320,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 180,
+          "fpAmount": 13,
+          "fnAmount": 1779,
+          "extraGood": 141,
+          "extraBad": 1,
+          "reasonableApproval": 0.88,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1295,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 205,
+          "fpAmount": 13,
+          "fnAmount": 2108,
+          "extraGood": 15,
+          "extraBad": 1,
+          "reasonableApproval": 0.8633333333333333,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 1380,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 120,
+          "fpAmount": 0,
+          "fnAmount": 1170,
+          "extraGood": 24,
+          "extraBad": 0,
+          "reasonableApproval": 0.92,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 671,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 829,
+          "fpAmount": 0,
+          "fnAmount": 8645,
+          "extraGood": 790,
+          "extraBad": 3,
+          "reasonableApproval": 0.44733333333333336,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": []
+    },
+    {
+      "id": "concentrated",
+      "name": "单一地址 45%",
+      "top": 4500,
+      "turnout": 0.7,
+      "goodAccuracy": 0.8,
+      "badAccuracy": 0.8,
+      "parent": "balanced",
+      "weights": [
+        4500,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 871,
+          "TN": 1338,
+          "FP": 162,
+          "FN": 629,
+          "fpAmount": 1661,
+          "fnAmount": 6656,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5806666666666667,
+          "unreasonableApproval": 0.108,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 880,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 620,
+          "fpAmount": 2074,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 880,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 620,
+          "fpAmount": 2074,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 0,
+          "bad": 0,
+          "goodAmount": 0,
+          "badAmount": 0
+        },
+        "C_minus_A": {
+          "good": 9,
+          "bad": 41,
+          "goodAmount": 120,
+          "badAmount": 413
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": [
+            0.21951219512195122,
+            null
+          ]
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            0.21951219512195122
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            0,
+            0.21951219512195122
+          ]
+        }
+      ],
+      "observedTurnout": 0.7033851666666666,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 291,
+              "TN": 448,
+              "FP": 52,
+              "FN": 209,
+              "fpAmount": 582,
+              "fnAmount": 2302,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.582,
+              "unreasonableApproval": 0.104,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 297,
+              "TN": 432,
+              "FP": 68,
+              "FN": 203,
+              "fpAmount": 748,
+              "fnAmount": 2227,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.594,
+              "unreasonableApproval": 0.136,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 297,
+              "TN": 432,
+              "FP": 68,
+              "FN": 203,
+              "fpAmount": 748,
+              "fnAmount": 2227,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.594,
+              "unreasonableApproval": 0.136,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 6,
+              "bad": 16,
+              "goodAmount": 75,
+              "badAmount": 166
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.375,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.375
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.375
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 304,
+              "TN": 447,
+              "FP": 53,
+              "FN": 196,
+              "fpAmount": 498,
+              "fnAmount": 1996,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.608,
+              "unreasonableApproval": 0.106,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 306,
+              "TN": 437,
+              "FP": 63,
+              "FN": 194,
+              "fpAmount": 604,
+              "fnAmount": 1971,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.612,
+              "unreasonableApproval": 0.126,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 306,
+              "TN": 437,
+              "FP": 63,
+              "FN": 194,
+              "fpAmount": 604,
+              "fnAmount": 1971,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.612,
+              "unreasonableApproval": 0.126,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 2,
+              "bad": 10,
+              "goodAmount": 25,
+              "badAmount": 106
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.2,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.2
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 276,
+              "TN": 443,
+              "FP": 57,
+              "FN": 224,
+              "fpAmount": 581,
+              "fnAmount": 2358,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.552,
+              "unreasonableApproval": 0.114,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 277,
+              "TN": 428,
+              "FP": 72,
+              "FN": 223,
+              "fpAmount": 722,
+              "fnAmount": 2338,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.554,
+              "unreasonableApproval": 0.144,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 277,
+              "TN": 428,
+              "FP": 72,
+              "FN": 223,
+              "fpAmount": 722,
+              "fnAmount": 2338,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.554,
+              "unreasonableApproval": 0.144,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 1,
+              "bad": 15,
+              "goodAmount": 20,
+              "badAmount": 141
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.06666666666666667,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.06666666666666667
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.06666666666666667
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 880,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 620,
+          "fpAmount": 2074,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 880,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 620,
+          "fpAmount": 2074,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 880,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 620,
+          "fpAmount": 2074,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 876,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 624,
+          "fpAmount": 2074,
+          "fnAmount": 6590,
+          "extraGood": 4,
+          "extraBad": 0,
+          "reasonableApproval": 0.584,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 874,
+          "TN": 1297,
+          "FP": 203,
+          "FN": 626,
+          "fpAmount": 2074,
+          "fnAmount": 6611,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5826666666666667,
+          "unreasonableApproval": 0.13533333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 877,
+          "TN": 1360,
+          "FP": 140,
+          "FN": 623,
+          "fpAmount": 1492,
+          "fnAmount": 6581,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5846666666666667,
+          "unreasonableApproval": 0.09333333333333334,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 859,
+          "TN": 1492,
+          "FP": 8,
+          "FN": 641,
+          "fpAmount": 81,
+          "fnAmount": 6784,
+          "extraGood": 21,
+          "extraBad": 195,
+          "reasonableApproval": 0.5726666666666667,
+          "unreasonableApproval": 0.005333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": [
+        [
+          "redundant",
+          "approve35",
+          "default"
+        ]
+      ]
+    },
+    {
+      "id": "low",
+      "name": "较低参与",
+      "top": 500,
+      "turnout": 0.4,
+      "goodAccuracy": 0.8,
+      "badAccuracy": 0.8,
+      "parent": "balanced",
+      "weights": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 43,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1457,
+          "fpAmount": 0,
+          "fnAmount": 15153,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.028666666666666667,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 368,
+          "TN": 1499,
+          "FP": 1,
+          "FN": 1132,
+          "fpAmount": 1,
+          "fnAmount": 11864,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.24533333333333332,
+          "unreasonableApproval": 0.0006666666666666666,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 297,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1203,
+          "fpAmount": 0,
+          "fnAmount": 12629,
+          "extraGood": 71,
+          "extraBad": 1,
+          "reasonableApproval": 0.198,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 71,
+          "bad": 1,
+          "goodAmount": 765,
+          "badAmount": 1
+        },
+        "C_minus_A": {
+          "good": 254,
+          "bad": 0,
+          "goodAmount": 2524,
+          "badAmount": 0
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": null
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            71
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            71,
+            null
+          ]
+        }
+      ],
+      "observedTurnout": 0.40145,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 15,
+              "TN": 500,
+              "FP": 0,
+              "FN": 485,
+              "fpAmount": 0,
+              "fnAmount": 5039,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.03,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 130,
+              "TN": 500,
+              "FP": 0,
+              "FN": 370,
+              "fpAmount": 0,
+              "fnAmount": 3899,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.26,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 102,
+              "TN": 500,
+              "FP": 0,
+              "FN": 398,
+              "fpAmount": 0,
+              "fnAmount": 4161,
+              "extraGood": 28,
+              "extraBad": 0,
+              "reasonableApproval": 0.204,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 28,
+              "bad": 0,
+              "goodAmount": 262,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 87,
+              "bad": 0,
+              "goodAmount": 878,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                null
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 12,
+              "TN": 500,
+              "FP": 0,
+              "FN": 488,
+              "fpAmount": 0,
+              "fnAmount": 5008,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.024,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 120,
+              "TN": 500,
+              "FP": 0,
+              "FN": 380,
+              "fpAmount": 0,
+              "fnAmount": 3946,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.24,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 100,
+              "TN": 500,
+              "FP": 0,
+              "FN": 400,
+              "fpAmount": 0,
+              "fnAmount": 4191,
+              "extraGood": 20,
+              "extraBad": 0,
+              "reasonableApproval": 0.2,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 20,
+              "bad": 0,
+              "goodAmount": 245,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 88,
+              "bad": 0,
+              "goodAmount": 817,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                null
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 16,
+              "TN": 500,
+              "FP": 0,
+              "FN": 484,
+              "fpAmount": 0,
+              "fnAmount": 5106,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.032,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 118,
+              "TN": 499,
+              "FP": 1,
+              "FN": 382,
+              "fpAmount": 1,
+              "fnAmount": 4019,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.236,
+              "unreasonableApproval": 0.002,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 95,
+              "TN": 500,
+              "FP": 0,
+              "FN": 405,
+              "fpAmount": 0,
+              "fnAmount": 4277,
+              "extraGood": 23,
+              "extraBad": 1,
+              "reasonableApproval": 0.19,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 23,
+              "bad": 1,
+              "goodAmount": 258,
+              "badAmount": 1
+            },
+            "C_minus_A": {
+              "good": 79,
+              "bad": 0,
+              "goodAmount": 829,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                23
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                23,
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 368,
+          "TN": 1499,
+          "FP": 1,
+          "FN": 1132,
+          "fpAmount": 1,
+          "fnAmount": 11864,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.24533333333333332,
+          "unreasonableApproval": 0.0006666666666666666,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 347,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1153,
+          "fpAmount": 0,
+          "fnAmount": 12088,
+          "extraGood": 21,
+          "extraBad": 1,
+          "reasonableApproval": 0.23133333333333334,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 297,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1203,
+          "fpAmount": 0,
+          "fnAmount": 12629,
+          "extraGood": 71,
+          "extraBad": 1,
+          "reasonableApproval": 0.198,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 210,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1290,
+          "fpAmount": 0,
+          "fnAmount": 13502,
+          "extraGood": 158,
+          "extraBad": 1,
+          "reasonableApproval": 0.14,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 83,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1417,
+          "fpAmount": 0,
+          "fnAmount": 14787,
+          "extraGood": 3,
+          "extraBad": 0,
+          "reasonableApproval": 0.05533333333333333,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 297,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1203,
+          "fpAmount": 0,
+          "fnAmount": 12629,
+          "extraGood": 47,
+          "extraBad": 0,
+          "reasonableApproval": 0.198,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 17,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1483,
+          "fpAmount": 0,
+          "fnAmount": 15461,
+          "extraGood": 351,
+          "extraBad": 1,
+          "reasonableApproval": 0.011333333333333334,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": [
+        [
+          "default",
+          "support60"
+        ]
+      ]
+    },
+    {
+      "id": "mixed",
+      "name": "判断能力差异",
+      "top": 500,
+      "turnout": 0.7,
+      "goodAccuracy": 0.8,
+      "badAccuracy": 0.8,
+      "parent": "balanced",
+      "spread": 0.12,
+      "weights": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 914,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 586,
+          "fpAmount": 0,
+          "fnAmount": 6038,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.6093333333333333,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 1464,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 36,
+          "fpAmount": 10,
+          "fnAmount": 379,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.976,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1417,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 83,
+          "fpAmount": 0,
+          "fnAmount": 813,
+          "extraGood": 47,
+          "extraBad": 2,
+          "reasonableApproval": 0.9446666666666667,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 47,
+          "bad": 2,
+          "goodAmount": 434,
+          "badAmount": 10
+        },
+        "C_minus_A": {
+          "good": 503,
+          "bad": 0,
+          "goodAmount": 5225,
+          "badAmount": 0
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": null
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            23.5
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            23.5,
+            null
+          ]
+        }
+      ],
+      "observedTurnout": 0.6980833333333333,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 315,
+              "TN": 500,
+              "FP": 0,
+              "FN": 185,
+              "fpAmount": 0,
+              "fnAmount": 1971,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.63,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 487,
+              "TN": 500,
+              "FP": 0,
+              "FN": 13,
+              "fpAmount": 0,
+              "fnAmount": 120,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.974,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 474,
+              "TN": 500,
+              "FP": 0,
+              "FN": 26,
+              "fpAmount": 0,
+              "fnAmount": 281,
+              "extraGood": 13,
+              "extraBad": 0,
+              "reasonableApproval": 0.948,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 13,
+              "bad": 0,
+              "goodAmount": 161,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 159,
+              "bad": 0,
+              "goodAmount": 1690,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                null
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 293,
+              "TN": 500,
+              "FP": 0,
+              "FN": 207,
+              "fpAmount": 0,
+              "fnAmount": 2125,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.586,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 485,
+              "TN": 498,
+              "FP": 2,
+              "FN": 15,
+              "fpAmount": 10,
+              "fnAmount": 167,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.97,
+              "unreasonableApproval": 0.004,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 471,
+              "TN": 500,
+              "FP": 0,
+              "FN": 29,
+              "fpAmount": 0,
+              "fnAmount": 305,
+              "extraGood": 14,
+              "extraBad": 2,
+              "reasonableApproval": 0.942,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 14,
+              "bad": 2,
+              "goodAmount": 138,
+              "badAmount": 10
+            },
+            "C_minus_A": {
+              "good": 178,
+              "bad": 0,
+              "goodAmount": 1820,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                7
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                7,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 306,
+              "TN": 500,
+              "FP": 0,
+              "FN": 194,
+              "fpAmount": 0,
+              "fnAmount": 1942,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.612,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 492,
+              "TN": 500,
+              "FP": 0,
+              "FN": 8,
+              "fpAmount": 0,
+              "fnAmount": 92,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.984,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 472,
+              "TN": 500,
+              "FP": 0,
+              "FN": 28,
+              "fpAmount": 0,
+              "fnAmount": 227,
+              "extraGood": 20,
+              "extraBad": 0,
+              "reasonableApproval": 0.944,
+              "unreasonableApproval": 0,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 20,
+              "bad": 0,
+              "goodAmount": 135,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 166,
+              "bad": 0,
+              "goodAmount": 1715,
+              "badAmount": 0
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": null
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                null
+              ]
+            },
+            {
+              "id": "default",
+              "interval": null
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 1464,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 36,
+          "fpAmount": 10,
+          "fnAmount": 379,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.976,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 1452,
+          "TN": 1498,
+          "FP": 2,
+          "FN": 48,
+          "fpAmount": 10,
+          "fnAmount": 461,
+          "extraGood": 12,
+          "extraBad": 0,
+          "reasonableApproval": 0.968,
+          "unreasonableApproval": 0.0013333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1417,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 83,
+          "fpAmount": 0,
+          "fnAmount": 813,
+          "extraGood": 47,
+          "extraBad": 2,
+          "reasonableApproval": 0.9446666666666667,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 1329,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 171,
+          "fpAmount": 0,
+          "fnAmount": 1733,
+          "extraGood": 135,
+          "extraBad": 2,
+          "reasonableApproval": 0.886,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1302,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 198,
+          "fpAmount": 0,
+          "fnAmount": 2072,
+          "extraGood": 13,
+          "extraBad": 2,
+          "reasonableApproval": 0.868,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 1385,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 115,
+          "fpAmount": 0,
+          "fnAmount": 1159,
+          "extraGood": 22,
+          "extraBad": 0,
+          "reasonableApproval": 0.9233333333333333,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 665,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 835,
+          "fpAmount": 0,
+          "fnAmount": 8665,
+          "extraGood": 799,
+          "extraBad": 2,
+          "reasonableApproval": 0.44333333333333336,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": []
+    },
+    {
+      "id": "biased",
+      "name": "45% 地址偏向不合理申请",
+      "top": 4500,
+      "turnout": 0.7,
+      "goodAccuracy": 0.8,
+      "badAccuracy": 0.8,
+      "parent": "concentrated",
+      "topBadBias": 0.45,
+      "weights": [
+        4500,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        290,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289,
+        289
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 871,
+          "TN": 957,
+          "FP": 543,
+          "FN": 629,
+          "fpAmount": 5710,
+          "fnAmount": 6656,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5806666666666667,
+          "unreasonableApproval": 0.362,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 880,
+          "TN": 813,
+          "FP": 687,
+          "FN": 620,
+          "fpAmount": 7156,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 880,
+          "TN": 813,
+          "FP": 687,
+          "FN": 620,
+          "fpAmount": 7156,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 0,
+          "bad": 0,
+          "goodAmount": 0,
+          "badAmount": 0
+        },
+        "C_minus_A": {
+          "good": 9,
+          "bad": 144,
+          "goodAmount": 120,
+          "badAmount": 1446
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": [
+            0.0625,
+            null
+          ]
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            0.0625
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            0,
+            0.0625
+          ]
+        }
+      ],
+      "observedTurnout": 0.7033851666666666,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 291,
+              "TN": 322,
+              "FP": 178,
+              "FN": 209,
+              "fpAmount": 1925,
+              "fnAmount": 2302,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.582,
+              "unreasonableApproval": 0.356,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 297,
+              "TN": 267,
+              "FP": 233,
+              "FN": 203,
+              "fpAmount": 2459,
+              "fnAmount": 2227,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.594,
+              "unreasonableApproval": 0.466,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 297,
+              "TN": 267,
+              "FP": 233,
+              "FN": 203,
+              "fpAmount": 2459,
+              "fnAmount": 2227,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.594,
+              "unreasonableApproval": 0.466,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 6,
+              "bad": 55,
+              "goodAmount": 75,
+              "badAmount": 534
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.10909090909090909,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.10909090909090909
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.10909090909090909
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 304,
+              "TN": 319,
+              "FP": 181,
+              "FN": 196,
+              "fpAmount": 1861,
+              "fnAmount": 1996,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.608,
+              "unreasonableApproval": 0.362,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 306,
+              "TN": 281,
+              "FP": 219,
+              "FN": 194,
+              "fpAmount": 2255,
+              "fnAmount": 1971,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.612,
+              "unreasonableApproval": 0.438,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 306,
+              "TN": 281,
+              "FP": 219,
+              "FN": 194,
+              "fpAmount": 2255,
+              "fnAmount": 1971,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.612,
+              "unreasonableApproval": 0.438,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 2,
+              "bad": 38,
+              "goodAmount": 25,
+              "badAmount": 394
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.05263157894736842,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.05263157894736842
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.05263157894736842
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 276,
+              "TN": 316,
+              "FP": 184,
+              "FN": 224,
+              "fpAmount": 1924,
+              "fnAmount": 2358,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.552,
+              "unreasonableApproval": 0.368,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 277,
+              "TN": 265,
+              "FP": 235,
+              "FN": 223,
+              "fpAmount": 2442,
+              "fnAmount": 2338,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.554,
+              "unreasonableApproval": 0.47,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 277,
+              "TN": 265,
+              "FP": 235,
+              "FN": 223,
+              "fpAmount": 2442,
+              "fnAmount": 2338,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.554,
+              "unreasonableApproval": 0.47,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 0,
+              "bad": 0,
+              "goodAmount": 0,
+              "badAmount": 0
+            },
+            "C_minus_A": {
+              "good": 1,
+              "bad": 51,
+              "goodAmount": 20,
+              "badAmount": 518
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                0.0196078431372549,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                0.0196078431372549
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                0,
+                0.0196078431372549
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 880,
+          "TN": 813,
+          "FP": 687,
+          "FN": 620,
+          "fpAmount": 7156,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 880,
+          "TN": 813,
+          "FP": 687,
+          "FN": 620,
+          "fpAmount": 7156,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 880,
+          "TN": 813,
+          "FP": 687,
+          "FN": 620,
+          "fpAmount": 7156,
+          "fnAmount": 6536,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5866666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 876,
+          "TN": 813,
+          "FP": 687,
+          "FN": 624,
+          "fpAmount": 7156,
+          "fnAmount": 6590,
+          "extraGood": 4,
+          "extraBad": 0,
+          "reasonableApproval": 0.584,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 874,
+          "TN": 813,
+          "FP": 687,
+          "FN": 626,
+          "fpAmount": 7156,
+          "fnAmount": 6611,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5826666666666667,
+          "unreasonableApproval": 0.458,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 877,
+          "TN": 1009,
+          "FP": 491,
+          "FN": 623,
+          "fpAmount": 5090,
+          "fnAmount": 6581,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.5846666666666667,
+          "unreasonableApproval": 0.3273333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 859,
+          "TN": 1473,
+          "FP": 27,
+          "FN": 641,
+          "fpAmount": 263,
+          "fnAmount": 6784,
+          "extraGood": 21,
+          "extraBad": 660,
+          "reasonableApproval": 0.5726666666666667,
+          "unreasonableApproval": 0.018,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": [
+        [
+          "redundant",
+          "approve35",
+          "default"
+        ]
+      ]
+    },
+    {
+      "id": "uncertain",
+      "name": "较弱辨别能力",
+      "top": 500,
+      "turnout": 0.7,
+      "goodAccuracy": 0.65,
+      "badAccuracy": 0.65,
+      "parent": "balanced",
+      "weights": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "samples": 3000,
+      "mechanisms": [
+        {
+          "id": "absolute",
+          "title": "绝对多数",
+          "TP": 409,
+          "TN": 1495,
+          "FP": 5,
+          "FN": 1091,
+          "fpAmount": 57,
+          "fnAmount": 11309,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.27266666666666667,
+          "unreasonableApproval": 0.0033333333333333335,
+          "absoluteRedundant": null,
+          "participationRedundant": null
+        },
+        {
+          "id": "dual",
+          "title": "双重门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 0,
+          "TP": 1229,
+          "TN": 1350,
+          "FP": 150,
+          "FN": 271,
+          "fpAmount": 1541,
+          "fnAmount": 2786,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.8193333333333334,
+          "unreasonableApproval": 0.1,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1086,
+          "TN": 1404,
+          "FP": 96,
+          "FN": 414,
+          "fpAmount": 1024,
+          "fnAmount": 4296,
+          "extraGood": 143,
+          "extraBad": 54,
+          "reasonableApproval": 0.724,
+          "unreasonableApproval": 0.064,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        }
+      ],
+      "switches": {
+        "B_minus_C": {
+          "good": 143,
+          "bad": 54,
+          "goodAmount": 1510,
+          "badAmount": 517
+        },
+        "C_minus_A": {
+          "good": 677,
+          "bad": 91,
+          "goodAmount": 7013,
+          "badAmount": 967
+        }
+      },
+      "costs": [
+        {
+          "id": "absolute",
+          "interval": [
+            7.43956043956044,
+            null
+          ]
+        },
+        {
+          "id": "dual",
+          "interval": [
+            0,
+            2.6481481481481484
+          ]
+        },
+        {
+          "id": "default",
+          "interval": [
+            2.6481481481481484,
+            7.43956043956044
+          ]
+        }
+      ],
+      "observedTurnout": 0.6980833333333333,
+      "seeds": [
+        {
+          "seed": 20261202,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 137,
+              "TN": 499,
+              "FP": 1,
+              "FN": 363,
+              "fpAmount": 15,
+              "fnAmount": 3731,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.274,
+              "unreasonableApproval": 0.002,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 407,
+              "TN": 448,
+              "FP": 52,
+              "FN": 93,
+              "fpAmount": 503,
+              "fnAmount": 941,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.814,
+              "unreasonableApproval": 0.104,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 363,
+              "TN": 468,
+              "FP": 32,
+              "FN": 137,
+              "fpAmount": 321,
+              "fnAmount": 1442,
+              "extraGood": 44,
+              "extraBad": 20,
+              "reasonableApproval": 0.726,
+              "unreasonableApproval": 0.064,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 44,
+              "bad": 20,
+              "goodAmount": 501,
+              "badAmount": 182
+            },
+            "C_minus_A": {
+              "good": 226,
+              "bad": 31,
+              "goodAmount": 2289,
+              "badAmount": 306
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                7.290322580645161,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                2.2
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                2.2,
+                7.290322580645161
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 21876541,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 132,
+              "TN": 498,
+              "FP": 2,
+              "FN": 368,
+              "fpAmount": 29,
+              "fnAmount": 3779,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.264,
+              "unreasonableApproval": 0.004,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 419,
+              "TN": 451,
+              "FP": 49,
+              "FN": 81,
+              "fpAmount": 537,
+              "fnAmount": 852,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.838,
+              "unreasonableApproval": 0.098,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 368,
+              "TN": 465,
+              "FP": 35,
+              "FN": 132,
+              "fpAmount": 412,
+              "fnAmount": 1395,
+              "extraGood": 51,
+              "extraBad": 14,
+              "reasonableApproval": 0.736,
+              "unreasonableApproval": 0.07,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 51,
+              "bad": 14,
+              "goodAmount": 543,
+              "badAmount": 125
+            },
+            "C_minus_A": {
+              "good": 236,
+              "bad": 33,
+              "goodAmount": 2384,
+              "badAmount": 383
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                7.151515151515151,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                3.642857142857143
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                3.642857142857143,
+                7.151515151515151
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 8467703,
+          "samples": 1000,
+          "mechanisms": [
+            {
+              "id": "absolute",
+              "title": "绝对多数",
+              "TP": 140,
+              "TN": 498,
+              "FP": 2,
+              "FN": 360,
+              "fpAmount": 13,
+              "fnAmount": 3799,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.28,
+              "unreasonableApproval": 0.004,
+              "absoluteRedundant": null,
+              "participationRedundant": null
+            },
+            {
+              "id": "dual",
+              "title": "双重门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 0,
+              "TP": 403,
+              "TN": 451,
+              "FP": 49,
+              "FN": 97,
+              "fpAmount": 501,
+              "fnAmount": 993,
+              "extraGood": 0,
+              "extraBad": 0,
+              "reasonableApproval": 0.806,
+              "unreasonableApproval": 0.098,
+              "absoluteRedundant": true,
+              "participationRedundant": false
+            },
+            {
+              "id": "default",
+              "title": "默认三门槛",
+              "Q": 5000,
+              "S": 5000,
+              "A": 4000,
+              "TP": 355,
+              "TN": 471,
+              "FP": 29,
+              "FN": 145,
+              "fpAmount": 291,
+              "fnAmount": 1459,
+              "extraGood": 48,
+              "extraBad": 20,
+              "reasonableApproval": 0.71,
+              "unreasonableApproval": 0.058,
+              "absoluteRedundant": false,
+              "participationRedundant": false
+            }
+          ],
+          "switches": {
+            "B_minus_C": {
+              "good": 48,
+              "bad": 20,
+              "goodAmount": 466,
+              "badAmount": 210
+            },
+            "C_minus_A": {
+              "good": 215,
+              "bad": 27,
+              "goodAmount": 2340,
+              "badAmount": 278
+            }
+          },
+          "costs": [
+            {
+              "id": "absolute",
+              "interval": [
+                7.962962962962963,
+                null
+              ]
+            },
+            {
+              "id": "dual",
+              "interval": [
+                0,
+                2.4
+              ]
+            },
+            {
+              "id": "default",
+              "interval": [
+                2.4,
+                7.962962962962963
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": [
+        {
+          "id": "redundant",
+          "title": "第三门槛冗余",
+          "Q": 5000,
+          "S": 5000,
+          "A": 2500,
+          "TP": 1229,
+          "TN": 1350,
+          "FP": 150,
+          "FN": 271,
+          "fpAmount": 1541,
+          "fnAmount": 2786,
+          "extraGood": 0,
+          "extraBad": 0,
+          "reasonableApproval": 0.8193333333333334,
+          "unreasonableApproval": 0.1,
+          "absoluteRedundant": true,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve35",
+          "title": "绝对赞成 35%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 3500,
+          "TP": 1207,
+          "TN": 1364,
+          "FP": 136,
+          "FN": 293,
+          "fpAmount": 1454,
+          "fnAmount": 3014,
+          "extraGood": 22,
+          "extraBad": 14,
+          "reasonableApproval": 0.8046666666666666,
+          "unreasonableApproval": 0.09066666666666667,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "default",
+          "title": "默认三门槛",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1086,
+          "TN": 1404,
+          "FP": 96,
+          "FN": 414,
+          "fpAmount": 1024,
+          "fnAmount": 4296,
+          "extraGood": 143,
+          "extraBad": 54,
+          "reasonableApproval": 0.724,
+          "unreasonableApproval": 0.064,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "approve45",
+          "title": "绝对赞成 45%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 4500,
+          "TP": 890,
+          "TN": 1452,
+          "FP": 48,
+          "FN": 610,
+          "fpAmount": 470,
+          "fnAmount": 6291,
+          "extraGood": 339,
+          "extraBad": 102,
+          "reasonableApproval": 0.5933333333333334,
+          "unreasonableApproval": 0.032,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorum60",
+          "title": "参与率 60%",
+          "Q": 6000,
+          "S": 5000,
+          "A": 4000,
+          "TP": 1030,
+          "TN": 1407,
+          "FP": 93,
+          "FN": 470,
+          "fpAmount": 975,
+          "fnAmount": 4875,
+          "extraGood": 85,
+          "extraBad": 33,
+          "reasonableApproval": 0.6866666666666666,
+          "unreasonableApproval": 0.062,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "support60",
+          "title": "参与者赞成 >60%",
+          "Q": 5000,
+          "S": 6000,
+          "A": 4000,
+          "TP": 885,
+          "TN": 1468,
+          "FP": 32,
+          "FN": 615,
+          "fpAmount": 361,
+          "fnAmount": 6380,
+          "extraGood": 36,
+          "extraBad": 7,
+          "reasonableApproval": 0.59,
+          "unreasonableApproval": 0.021333333333333333,
+          "absoluteRedundant": false,
+          "participationRedundant": false
+        },
+        {
+          "id": "quorumOverlap",
+          "title": "绝对赞成 60%",
+          "Q": 5000,
+          "S": 5000,
+          "A": 6000,
+          "TP": 223,
+          "TN": 1500,
+          "FP": 0,
+          "FN": 1277,
+          "fpAmount": 0,
+          "fnAmount": 13336,
+          "extraGood": 1006,
+          "extraBad": 150,
+          "reasonableApproval": 0.14866666666666667,
+          "unreasonableApproval": 0,
+          "absoluteRedundant": false,
+          "participationRedundant": true
+        }
+      ],
+      "sampleEquivalent": []
+    }
+  ]
+}

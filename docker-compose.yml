@@ -1,0 +1,50 @@
+name: crowdfunding-dapp-v3
+
+x-app: &app
+  image: crowdfunding-dapp:v3
+  build:
+    context: .
+    args:
+      VITE_LOCAL_DEMO: "${VITE_LOCAL_DEMO:-0}"
+      VITE_WALLET_RPC: "http://127.0.0.1:${RPC_PORT:-8545}"
+
+services:
+  chain:
+    <<: *app
+    command: ["sh", "scripts/docker-chain.sh"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${RPC_PORT:-8545}:8545"
+    environment:
+      DAPP_DEPLOYMENT_DIR: /run/dapp
+    volumes:
+      - deployment:/run/dapp
+    healthcheck:
+      test: ["CMD", "node", "scripts/chain-health.js"]
+      interval: 5s
+      timeout: 4s
+      retries: 8
+      start_period: 10s
+
+  frontend:
+    <<: *app
+    command: ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "5173", "--strictPort"]
+    restart: unless-stopped
+    environment:
+      LOCAL_RPC: http://chain:8545
+      DAPP_DEPLOYMENT_DIR: /run/dapp
+    ports:
+      - "127.0.0.1:${DAPP_PORT:-5173}:5173"
+    volumes:
+      - deployment:/run/dapp:ro
+    depends_on:
+      chain:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "scripts/chain-health.js", "--frontend"]
+      interval: 5s
+      timeout: 4s
+      retries: 6
+
+volumes:
+  deployment:

@@ -1,0 +1,188 @@
+{
+  "budgetWei": 100,
+  "scenarios": [
+    {
+      "sequence": [
+        40,
+        35,
+        30,
+        15
+      ],
+      "groups": [
+        {
+          "mode": "提交预留",
+          "commitments": 90,
+          "excessPeak": 0,
+          "excessSteps": 0,
+          "rejected": 1,
+          "unpayable": 0,
+          "wastedSimulatedBallots": 0,
+          "ballots": 9,
+          "reused": true,
+          "gas": {
+            "submission": 279784,
+            "authorization": 139737,
+            "payment": 126213,
+            "rejectedRelease": 58464
+          }
+        },
+        {
+          "mode": "付款检查",
+          "commitments": 120,
+          "excessPeak": 20,
+          "excessSteps": 1,
+          "rejected": 0,
+          "unpayable": 1,
+          "wastedSimulatedBallots": 3,
+          "ballots": 12,
+          "reused": true,
+          "gas": {
+            "submission": 272425,
+            "authorization": 186316,
+            "payment": 131652,
+            "rejectedRelease": 46058
+          }
+        }
+      ]
+    },
+    {
+      "sequence": [
+        70,
+        20,
+        35,
+        15,
+        10
+      ],
+      "groups": [
+        {
+          "mode": "提交预留",
+          "commitments": 100,
+          "excessPeak": 0,
+          "excessSteps": 0,
+          "rejected": 2,
+          "unpayable": 0,
+          "wastedSimulatedBallots": 0,
+          "ballots": 9,
+          "reused": true,
+          "gas": {
+            "submission": 270184,
+            "authorization": 139737,
+            "payment": 126213,
+            "rejectedRelease": 75564
+          }
+        },
+        {
+          "mode": "付款检查",
+          "commitments": 150,
+          "excessPeak": 50,
+          "excessSteps": 1,
+          "rejected": 0,
+          "unpayable": 1,
+          "wastedSimulatedBallots": 3,
+          "ballots": 15,
+          "reused": true,
+          "gas": {
+            "submission": 323490,
+            "authorization": 232895,
+            "payment": 175536,
+            "rejectedRelease": 46058
+          }
+        }
+      ]
+    },
+    {
+      "sequence": [
+        20,
+        35,
+        20,
+        70,
+        25
+      ],
+      "groups": [
+        {
+          "mode": "提交预留",
+          "commitments": 100,
+          "excessPeak": 0,
+          "excessSteps": 0,
+          "rejected": 1,
+          "unpayable": 0,
+          "wastedSimulatedBallots": 0,
+          "ballots": 12,
+          "reused": true,
+          "gas": {
+            "submission": 331580,
+            "authorization": 186316,
+            "payment": 169884,
+            "rejectedRelease": 75564
+          }
+        },
+        {
+          "mode": "付款检查",
+          "commitments": 170,
+          "excessPeak": 70,
+          "excessSteps": 3,
+          "rejected": 0,
+          "unpayable": 1,
+          "wastedSimulatedBallots": 3,
+          "ballots": 15,
+          "reused": true,
+          "gas": {
+            "submission": 323490,
+            "authorization": 232895,
+            "payment": 170736,
+            "rejectedRelease": 46058
+          }
+        }
+      ]
+    },
+    {
+      "sequence": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "groups": [
+        {
+          "mode": "提交预留",
+          "commitments": 90,
+          "excessPeak": 0,
+          "excessSteps": 0,
+          "rejected": 2,
+          "unpayable": 0,
+          "wastedSimulatedBallots": 0,
+          "ballots": 18,
+          "reused": true,
+          "gas": {
+            "submission": 463972,
+            "authorization": 279474,
+            "payment": 257226,
+            "rejectedRelease": 58464
+          }
+        },
+        {
+          "mode": "付款检查",
+          "commitments": 120,
+          "excessPeak": 20,
+          "excessSteps": 2,
+          "rejected": 0,
+          "unpayable": 2,
+          "wastedSimulatedBallots": 6,
+          "ballots": 24,
+          "reused": true,
+          "gas": {
+            "submission": 476685,
+            "authorization": 372632,
+            "payment": 263304,
+            "rejectedRelease": 46058
+          }
+        }
+      ]
+    }
+  ],
+  "note": "BudgetModel 原型，对照只改变预留时点。三票为每笔审批的固定模拟量。Gas 为通过的链上交易回执；拒绝估算不发交易。"
+}

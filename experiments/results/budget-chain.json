@@ -1,0 +1,77 @@
+{
+  "command": "npm run experiment",
+  "method": "Hardhat 合约实验",
+  "fundingEth": 10,
+  "requestsEth": [
+    6,
+    5
+  ],
+  "groups": [
+    {
+      "group": "A",
+      "deploymentGas": 383905,
+      "steps": {
+        "submit6": {
+          "success": true,
+          "gasUsed": 68225
+        },
+        "submit5": {
+          "success": true,
+          "gasUsed": 51125
+        },
+        "approve6": {
+          "success": true,
+          "gasUsed": 46095
+        },
+        "approve5": {
+          "success": true,
+          "gasUsed": 46107
+        },
+        "pay6": {
+          "success": true,
+          "gasUsed": 46372
+        },
+        "pay5": {
+          "success": false,
+          "gasUsed": 30652
+        }
+      },
+      "totalTransactionGas": 288576,
+      "acceptedEth": 11,
+      "overcommitEth": 1,
+      "discovery": "pay5",
+      "unusableApprovals": 1,
+      "paidEth": 6
+    },
+    {
+      "group": "B",
+      "deploymentGas": 383917,
+      "steps": {
+        "submit6": {
+          "success": true,
+          "gasUsed": 95656
+        },
+        "submit5": {
+          "success": false,
+          "gasUsed": 23738
+        },
+        "approve6": {
+          "success": true,
+          "gasUsed": 46095
+        },
+        "approve5": null,
+        "pay6": {
+          "success": true,
+          "gasUsed": 41359
+        },
+        "pay5": null
+      },
+      "totalTransactionGas": 206848,
+      "acceptedEth": 6,
+      "overcommitEth": 0,
+      "discovery": "submit5",
+      "unusableApprovals": 0,
+      "paidEth": 6
+    }
+  ]
+}

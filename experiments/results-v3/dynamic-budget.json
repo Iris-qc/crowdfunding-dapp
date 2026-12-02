@@ -1,0 +1,2379 @@
+{
+  "illustrative": [
+    {
+      "id": "blocking",
+      "title": "早到的否决申请阻塞后来需求",
+      "deadline": 6,
+      "retry": true,
+      "requests": [
+        {
+          "arrival": 0,
+          "amount": 75,
+          "approved": false,
+          "duration": 4
+        },
+        {
+          "arrival": 1,
+          "amount": 50,
+          "approved": true,
+          "duration": 3
+        }
+      ],
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "paidCount": 0,
+          "paidUnits": 0,
+          "approvedUnpaid": 0,
+          "approvedUnpaidUnits": 0,
+          "reviewRounds": 1,
+          "submissionAttempts": 2,
+          "budgetDenials": 1,
+          "retried": 0,
+          "cutoffDenials": 1,
+          "paymentAttempts": 0,
+          "reservationDays": 300,
+          "available": 100,
+          "potentialApprovals": 1,
+          "unfinishedPotentialApprovals": 1,
+          "paidWaitDays": 0,
+          "restrictedWaitDays": 5,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 75,
+              "action": "review-started",
+              "available": 25,
+              "reserved": 75,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 50,
+              "action": "budget-denied",
+              "available": 25,
+              "reserved": 75,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 0,
+              "amount": 75,
+              "action": "voted-down",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 1,
+              "amount": 50,
+              "action": "cutoff",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 75,
+              "approved": false,
+              "duration": 4,
+              "id": 0,
+              "status": "voted-down",
+              "tries": 1,
+              "ends": 4
+            },
+            {
+              "arrival": 1,
+              "amount": 50,
+              "approved": true,
+              "duration": 3,
+              "id": 1,
+              "status": "cutoff",
+              "tries": 1
+            }
+          ]
+        },
+        {
+          "mode": "pay-check",
+          "paidCount": 1,
+          "paidUnits": 50,
+          "approvedUnpaid": 0,
+          "approvedUnpaidUnits": 0,
+          "reviewRounds": 2,
+          "submissionAttempts": 2,
+          "budgetDenials": 0,
+          "retried": 0,
+          "cutoffDenials": 0,
+          "paymentAttempts": 1,
+          "reservationDays": 0,
+          "available": 50,
+          "potentialApprovals": 1,
+          "unfinishedPotentialApprovals": 0,
+          "paidWaitDays": 3,
+          "restrictedWaitDays": 3,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 75,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 50,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 0,
+              "amount": 75,
+              "action": "voted-down",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 1,
+              "amount": 50,
+              "action": "paid",
+              "available": 50,
+              "reserved": 0,
+              "paid": 50
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 75,
+              "approved": false,
+              "duration": 4,
+              "id": 0,
+              "status": "voted-down",
+              "tries": 1,
+              "ends": 4
+            },
+            {
+              "arrival": 1,
+              "amount": 50,
+              "approved": true,
+              "duration": 3,
+              "id": 1,
+              "status": "paid",
+              "tries": 1,
+              "ends": 4,
+              "paidAt": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "释放后重试兑现",
+      "deadline": 8,
+      "retry": true,
+      "requests": [
+        {
+          "arrival": 0,
+          "amount": 75,
+          "approved": false,
+          "duration": 3
+        },
+        {
+          "arrival": 1,
+          "amount": 50,
+          "approved": true,
+          "duration": 3
+        }
+      ],
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "paidCount": 1,
+          "paidUnits": 50,
+          "approvedUnpaid": 0,
+          "approvedUnpaidUnits": 0,
+          "reviewRounds": 2,
+          "submissionAttempts": 3,
+          "budgetDenials": 1,
+          "retried": 1,
+          "cutoffDenials": 0,
+          "paymentAttempts": 1,
+          "reservationDays": 375,
+          "available": 50,
+          "potentialApprovals": 1,
+          "unfinishedPotentialApprovals": 0,
+          "paidWaitDays": 5,
+          "restrictedWaitDays": 5,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 75,
+              "action": "review-started",
+              "available": 25,
+              "reserved": 75,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 50,
+              "action": "budget-denied",
+              "available": 25,
+              "reserved": 75,
+              "paid": 0
+            },
+            {
+              "day": 3,
+              "need": 0,
+              "amount": 75,
+              "action": "voted-down",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 3,
+              "need": 1,
+              "amount": 50,
+              "action": "review-started",
+              "available": 50,
+              "reserved": 50,
+              "paid": 0
+            },
+            {
+              "day": 6,
+              "need": 1,
+              "amount": 50,
+              "action": "paid",
+              "available": 50,
+              "reserved": 0,
+              "paid": 50
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 75,
+              "approved": false,
+              "duration": 3,
+              "id": 0,
+              "status": "voted-down",
+              "tries": 1,
+              "ends": 3
+            },
+            {
+              "arrival": 1,
+              "amount": 50,
+              "approved": true,
+              "duration": 3,
+              "id": 1,
+              "status": "paid",
+              "tries": 2,
+              "ends": 6,
+              "paidAt": 6
+            }
+          ]
+        },
+        {
+          "mode": "pay-check",
+          "paidCount": 1,
+          "paidUnits": 50,
+          "approvedUnpaid": 0,
+          "approvedUnpaidUnits": 0,
+          "reviewRounds": 2,
+          "submissionAttempts": 2,
+          "budgetDenials": 0,
+          "retried": 0,
+          "cutoffDenials": 0,
+          "paymentAttempts": 1,
+          "reservationDays": 0,
+          "available": 50,
+          "potentialApprovals": 1,
+          "unfinishedPotentialApprovals": 0,
+          "paidWaitDays": 3,
+          "restrictedWaitDays": 3,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 75,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 50,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 3,
+              "need": 0,
+              "amount": 75,
+              "action": "voted-down",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 1,
+              "amount": 50,
+              "action": "paid",
+              "available": 50,
+              "reserved": 0,
+              "paid": 50
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 75,
+              "approved": false,
+              "duration": 3,
+              "id": 0,
+              "status": "voted-down",
+              "tries": 1,
+              "ends": 3
+            },
+            {
+              "arrival": 1,
+              "amount": 50,
+              "approved": true,
+              "duration": 3,
+              "id": 1,
+              "status": "paid",
+              "tries": 1,
+              "ends": 4,
+              "paidAt": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commit",
+      "title": "支出竞争与无效审批",
+      "deadline": 7,
+      "retry": true,
+      "requests": [
+        {
+          "arrival": 0,
+          "amount": 60,
+          "approved": true,
+          "duration": 4
+        },
+        {
+          "arrival": 1,
+          "amount": 55,
+          "approved": true,
+          "duration": 2
+        }
+      ],
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "paidCount": 1,
+          "paidUnits": 60,
+          "approvedUnpaid": 0,
+          "approvedUnpaidUnits": 0,
+          "reviewRounds": 1,
+          "submissionAttempts": 2,
+          "budgetDenials": 1,
+          "retried": 0,
+          "cutoffDenials": 0,
+          "paymentAttempts": 1,
+          "reservationDays": 240,
+          "available": 40,
+          "potentialApprovals": 2,
+          "unfinishedPotentialApprovals": 1,
+          "paidWaitDays": 4,
+          "restrictedWaitDays": 10,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 60,
+              "action": "review-started",
+              "available": 40,
+              "reserved": 60,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 55,
+              "action": "budget-denied",
+              "available": 40,
+              "reserved": 60,
+              "paid": 0
+            },
+            {
+              "day": 4,
+              "need": 0,
+              "amount": 60,
+              "action": "paid",
+              "available": 40,
+              "reserved": 0,
+              "paid": 60
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 60,
+              "approved": true,
+              "duration": 4,
+              "id": 0,
+              "status": "paid",
+              "tries": 1,
+              "ends": 4,
+              "paidAt": 4
+            },
+            {
+              "arrival": 1,
+              "amount": 55,
+              "approved": true,
+              "duration": 2,
+              "id": 1,
+              "status": "retry-eligible",
+              "tries": 1
+            }
+          ]
+        },
+        {
+          "mode": "pay-check",
+          "paidCount": 1,
+          "paidUnits": 55,
+          "approvedUnpaid": 1,
+          "approvedUnpaidUnits": 60,
+          "reviewRounds": 2,
+          "submissionAttempts": 2,
+          "budgetDenials": 0,
+          "retried": 0,
+          "cutoffDenials": 0,
+          "paymentAttempts": 2,
+          "reservationDays": 0,
+          "available": 45,
+          "potentialApprovals": 2,
+          "unfinishedPotentialApprovals": 1,
+          "paidWaitDays": 2,
+          "restrictedWaitDays": 9,
+          "trace": [
+            {
+              "day": 0,
+              "need": 0,
+              "amount": 60,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 1,
+              "need": 1,
+              "amount": 55,
+              "action": "review-started",
+              "available": 100,
+              "reserved": 0,
+              "paid": 0
+            },
+            {
+              "day": 3,
+              "need": 1,
+              "amount": 55,
+              "action": "paid",
+              "available": 45,
+              "reserved": 0,
+              "paid": 55
+            },
+            {
+              "day": 4,
+              "need": 0,
+              "amount": 60,
+              "action": "approved-unpaid",
+              "available": 45,
+              "reserved": 0,
+              "paid": 55
+            }
+          ],
+          "finalNeeds": [
+            {
+              "arrival": 0,
+              "amount": 60,
+              "approved": true,
+              "duration": 4,
+              "id": 0,
+              "status": "approved-unpaid",
+              "tries": 1,
+              "ends": 4
+            },
+            {
+              "arrival": 1,
+              "amount": 55,
+              "approved": true,
+              "duration": 2,
+              "id": 1,
+              "status": "paid",
+              "tries": 1,
+              "ends": 3,
+              "paidAt": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": 0,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.7833333333333334,
+            "paidUnits": 49.983333333333334,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.883333333333334,
+            "submissionAttempts": 7,
+            "budgetDenials": 2.1166666666666667,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.7833333333333334,
+            "reservationDays": 276,
+            "available": 50.016666666666666,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.6833333333333333,
+            "paidWaitDays": 3.566666666666667,
+            "restrictedWaitDays": 9.258333333333333
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 3.7533783783783785
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 6.666666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.7027027027027026
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.058333333333333,
+            "paidUnits": 58.19166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.716666666666667,
+            "submissionAttempts": 9.775,
+            "budgetDenials": 4.058333333333334,
+            "retried": 2.775,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.058333333333333,
+            "reservationDays": 327.98333333333335,
+            "available": 41.80833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.4083333333333333,
+            "paidWaitDays": 4.875,
+            "restrictedWaitDays": 8.075
+          },
+          "paidOnlyDelay": 2.3684210526315788,
+          "restrictedDelay": 3.2736486486486487
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 6.666666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.7027027027027026
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.7833333333333334,
+            "paidUnits": 49.983333333333334,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.883333333333334,
+            "submissionAttempts": 7,
+            "budgetDenials": 2.1166666666666667,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.7833333333333334,
+            "reservationDays": 276,
+            "available": 50.016666666666666,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.6833333333333333,
+            "paidWaitDays": 3.566666666666667,
+            "restrictedWaitDays": 13.358333333333333
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 5.41554054054054
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 8.466666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 3.4324324324324325
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.058333333333333,
+            "paidUnits": 58.19166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.716666666666667,
+            "submissionAttempts": 9.775,
+            "budgetDenials": 4.058333333333334,
+            "retried": 2.775,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.058333333333333,
+            "reservationDays": 327.98333333333335,
+            "available": 41.80833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.4083333333333333,
+            "paidWaitDays": 4.875,
+            "restrictedWaitDays": 10.525
+          },
+          "paidOnlyDelay": 2.3684210526315788,
+          "restrictedDelay": 4.266891891891892
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 8.466666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 3.4324324324324325
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.0166666666666666,
+            "paidUnits": 84.23333333333333,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.9166666666666665,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.0833333333333335,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.0166666666666666,
+            "reservationDays": 220.11666666666667,
+            "available": 15.766666666666667,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.316666666666667,
+            "paidWaitDays": 6.033333333333333,
+            "restrictedWaitDays": 24.741666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 4.6390625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 23.55
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 4.415625
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.21666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.041666666666667,
+            "submissionAttempts": 8.158333333333333,
+            "budgetDenials": 4.116666666666666,
+            "retried": 1.1583333333333334,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.1416666666666666,
+            "reservationDays": 230.25,
+            "available": 10.783333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.991666666666666,
+            "restrictedWaitDays": 24.266666666666666
+          },
+          "paidOnlyDelay": 2.2254641909814326,
+          "restrictedDelay": 4.55
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 23.55
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 4.415625
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.0166666666666666,
+            "paidUnits": 84.23333333333333,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.9166666666666665,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.0833333333333335,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.0166666666666666,
+            "reservationDays": 220.11666666666667,
+            "available": 15.766666666666667,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.316666666666667,
+            "paidWaitDays": 6.033333333333333,
+            "restrictedWaitDays": 38.641666666666666
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 7.2453125
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 36.7
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 6.88125
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "spacing": 1,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.21666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.041666666666667,
+            "submissionAttempts": 8.158333333333333,
+            "budgetDenials": 4.116666666666666,
+            "retried": 1.1583333333333334,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.1416666666666666,
+            "reservationDays": 230.25,
+            "available": 10.783333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.991666666666666,
+            "restrictedWaitDays": 37.416666666666664
+          },
+          "paidOnlyDelay": 2.2254641909814326,
+          "restrictedDelay": 7.015625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 36.7
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 6.88125
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.1416666666666666,
+            "paidUnits": 32.34166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.216666666666667,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.783333333333333,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.1416666666666666,
+            "reservationDays": 458.25,
+            "available": 67.65833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.325,
+            "paidWaitDays": 5.708333333333333,
+            "restrictedWaitDays": 16.366666666666667
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.635135135135135
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 13.166666666666666
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 5.337837837837838
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.675,
+            "paidUnits": 46.74166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.533333333333333,
+            "submissionAttempts": 10.383333333333333,
+            "budgetDenials": 5.85,
+            "retried": 3.3833333333333333,
+            "cutoffDenials": 0.30833333333333335,
+            "paymentAttempts": 1.675,
+            "reservationDays": 644.75,
+            "available": 53.25833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.7916666666666666,
+            "paidWaitDays": 10.216666666666667,
+            "restrictedWaitDays": 16.366666666666667
+          },
+          "paidOnlyDelay": 6.099502487562189,
+          "restrictedDelay": 6.635135135135135
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 13.166666666666666
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 5.337837837837838
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.1416666666666666,
+            "paidUnits": 32.34166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.216666666666667,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.783333333333333,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.1416666666666666,
+            "reservationDays": 458.25,
+            "available": 67.65833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.325,
+            "paidWaitDays": 5.708333333333333,
+            "restrictedWaitDays": 24.316666666666666
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 9.858108108108109
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 14.966666666666667
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.0675675675675675
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.7083333333333333,
+            "paidUnits": 47.55833333333333,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.616666666666666,
+            "submissionAttempts": 10.691666666666666,
+            "budgetDenials": 6.075,
+            "retried": 3.691666666666667,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.7083333333333333,
+            "reservationDays": 655.2083333333334,
+            "available": 52.44166666666667,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.7583333333333333,
+            "paidWaitDays": 10.541666666666666,
+            "restrictedWaitDays": 20.95
+          },
+          "paidOnlyDelay": 6.170731707317073,
+          "restrictedDelay": 8.493243243243244
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 14.966666666666667
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.0675675675675675
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.45,
+            "paidUnits": 69.35,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.216666666666667,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.783333333333333,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.45,
+            "reservationDays": 458.25,
+            "available": 30.65,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.8833333333333333,
+            "paidWaitDays": 12.25,
+            "restrictedWaitDays": 35.34166666666667
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.6265625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 32.975
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.1828125
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.85,
+            "paidUnits": 81.025,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.716666666666667,
+            "submissionAttempts": 8.658333333333333,
+            "budgetDenials": 4.941666666666666,
+            "retried": 1.6583333333333334,
+            "cutoffDenials": 0.4666666666666667,
+            "paymentAttempts": 2.85,
+            "reservationDays": 530.5,
+            "available": 18.975,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.4833333333333334,
+            "paidWaitDays": 15.666666666666666,
+            "restrictedWaitDays": 35.34166666666667
+          },
+          "paidOnlyDelay": 5.497076023391813,
+          "restrictedDelay": 6.6265625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 32.975
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.1828125
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.45,
+            "paidUnits": 69.35,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.216666666666667,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.783333333333333,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.45,
+            "reservationDays": 458.25,
+            "available": 30.65,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.8833333333333333,
+            "paidWaitDays": 12.25,
+            "restrictedWaitDays": 52.641666666666666
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 9.8703125
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 46.125
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 8.6484375
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "spacing": 1,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.95,
+            "paidUnits": 83.59166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.841666666666667,
+            "submissionAttempts": 9.125,
+            "budgetDenials": 5.283333333333333,
+            "retried": 2.125,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.95,
+            "reservationDays": 546.2083333333334,
+            "available": 16.408333333333335,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.3833333333333333,
+            "paidWaitDays": 16.65,
+            "restrictedWaitDays": 49.74166666666667
+          },
+          "paidOnlyDelay": 5.6440677966101696,
+          "restrictedDelay": 9.3265625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 46.125
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 8.6484375
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.875,
+            "paidUnits": 53.525,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.275,
+            "submissionAttempts": 6,
+            "budgetDenials": 0.725,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 1.875,
+            "reservationDays": 306.46666666666664,
+            "available": 46.475,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.5916666666666667,
+            "paidWaitDays": 3.75,
+            "restrictedWaitDays": 5.241666666666666
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.125
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 1.975,
+            "paidUnits": 56.31666666666667,
+            "approvedUnpaid": 0.19166666666666668,
+            "approvedUnpaidUnits": 6.65,
+            "reviewRounds": 6,
+            "submissionAttempts": 6,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 2.1666666666666665,
+            "reservationDays": 0,
+            "available": 43.68333333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.49166666666666664,
+            "paidWaitDays": 3.95,
+            "restrictedWaitDays": 5.008333333333334
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.0304054054054053
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.975,
+            "paidUnits": 56.31666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.491666666666666,
+            "submissionAttempts": 6.433333333333334,
+            "budgetDenials": 0.9416666666666667,
+            "retried": 0.43333333333333335,
+            "cutoffDenials": 1.0333333333333334,
+            "paymentAttempts": 1.975,
+            "reservationDays": 320.4166666666667,
+            "available": 43.68333333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.49166666666666664,
+            "paidWaitDays": 4.075,
+            "restrictedWaitDays": 5.133333333333334
+          },
+          "paidOnlyDelay": 2.0632911392405062,
+          "restrictedDelay": 2.081081081081081
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 1.975,
+            "paidUnits": 56.31666666666667,
+            "approvedUnpaid": 0.19166666666666668,
+            "approvedUnpaidUnits": 6.65,
+            "reviewRounds": 6,
+            "submissionAttempts": 6,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 2.1666666666666665,
+            "reservationDays": 0,
+            "available": 43.68333333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.49166666666666664,
+            "paidWaitDays": 3.95,
+            "restrictedWaitDays": 5.008333333333334
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.0304054054054053
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.0833333333333335,
+            "paidUnits": 59.358333333333334,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.983333333333333,
+            "submissionAttempts": 7,
+            "budgetDenials": 1.0166666666666666,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.0833333333333335,
+            "reservationDays": 346.9,
+            "available": 40.641666666666666,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.38333333333333336,
+            "paidWaitDays": 4.166666666666667,
+            "restrictedWaitDays": 7.75
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 3.141891891891892
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 7
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.8378378378378377
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 6.141666666666667,
+            "submissionAttempts": 7.591666666666667,
+            "budgetDenials": 1.45,
+            "retried": 0.5916666666666667,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.1666666666666665,
+            "reservationDays": 357.68333333333334,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.475,
+            "restrictedWaitDays": 7.141666666666667
+          },
+          "paidOnlyDelay": 2.0653846153846156,
+          "restrictedDelay": 2.89527027027027
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 4.333333333333333,
+            "restrictedWaitDays": 7
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.8378378378378377
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.0083333333333333,
+            "paidUnits": 85.85,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.925,
+            "submissionAttempts": 6,
+            "budgetDenials": 2.075,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 3.0083333333333333,
+            "reservationDays": 224.78333333333333,
+            "available": 14.15,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.325,
+            "paidWaitDays": 6.016666666666667,
+            "restrictedWaitDays": 13.583333333333334
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.546875
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.066666666666667,
+            "paidUnits": 87.59166666666667,
+            "approvedUnpaid": 1.5166666666666666,
+            "approvedUnpaidUnits": 46.24166666666667,
+            "reviewRounds": 6,
+            "submissionAttempts": 6,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 4.583333333333333,
+            "reservationDays": 0,
+            "available": 12.408333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.2666666666666666,
+            "paidWaitDays": 6.133333333333334,
+            "restrictedWaitDays": 13.275
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.4890625
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.066666666666667,
+            "paidUnits": 87.59166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.975,
+            "submissionAttempts": 6.216666666666667,
+            "budgetDenials": 2.2416666666666667,
+            "retried": 0.21666666666666667,
+            "cutoffDenials": 1.025,
+            "paymentAttempts": 3.066666666666667,
+            "reservationDays": 228.25,
+            "available": 12.408333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.2666666666666666,
+            "paidWaitDays": 6.258333333333334,
+            "restrictedWaitDays": 13.4
+          },
+          "paidOnlyDelay": 2.0407608695652173,
+          "restrictedDelay": 2.5125
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.066666666666667,
+            "paidUnits": 87.59166666666667,
+            "approvedUnpaid": 1.5166666666666666,
+            "approvedUnpaidUnits": 46.24166666666667,
+            "reviewRounds": 6,
+            "submissionAttempts": 6,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 1,
+            "paymentAttempts": 4.583333333333333,
+            "reservationDays": 0,
+            "available": 12.408333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.2666666666666666,
+            "paidWaitDays": 6.133333333333334,
+            "restrictedWaitDays": 13.275
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 2.4890625
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.1166666666666667,
+            "paidUnits": 88.5,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.066666666666666,
+            "submissionAttempts": 7,
+            "budgetDenials": 2.933333333333333,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.1166666666666667,
+            "reservationDays": 232.01666666666668,
+            "available": 11.5,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.216666666666667,
+            "paidWaitDays": 6.233333333333333,
+            "restrictedWaitDays": 26.991666666666667
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 5.0609375
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 26.5
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 4.96875
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "spacing": 3,
+      "duration": 2,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.075,
+            "submissionAttempts": 7.3,
+            "budgetDenials": 3.225,
+            "retried": 0.3,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.1416666666666666,
+            "reservationDays": 233.11666666666667,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.408333333333333,
+            "restrictedWaitDays": 26.625
+          },
+          "paidOnlyDelay": 2.0397877984084882,
+          "restrictedDelay": 4.9921875
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 6.283333333333333,
+            "restrictedWaitDays": 26.5
+          },
+          "paidOnlyDelay": 2,
+          "restrictedDelay": 4.96875
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.075,
+            "paidUnits": 31.05,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3,
+            "submissionAttempts": 4,
+            "budgetDenials": 1,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 1.075,
+            "reservationDays": 436.625,
+            "available": 68.95,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.3916666666666666,
+            "paidWaitDays": 5.375,
+            "restrictedWaitDays": 10.533333333333333
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.27027027027027
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 1.3833333333333333,
+            "paidUnits": 40.40833333333333,
+            "approvedUnpaid": 0.041666666666666664,
+            "approvedUnpaidUnits": 1.525,
+            "reviewRounds": 4,
+            "submissionAttempts": 4,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 1.425,
+            "reservationDays": 0,
+            "available": 59.59166666666667,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.0833333333333333,
+            "paidWaitDays": 6.916666666666667,
+            "restrictedWaitDays": 10.125
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.10472972972973
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.2583333333333333,
+            "paidUnits": 36.59166666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.5083333333333333,
+            "submissionAttempts": 4.641666666666667,
+            "budgetDenials": 1.1333333333333333,
+            "retried": 0.6416666666666667,
+            "cutoffDenials": 3.3333333333333335,
+            "paymentAttempts": 1.2583333333333333,
+            "reservationDays": 514.9166666666666,
+            "available": 63.40833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.2083333333333333,
+            "paidWaitDays": 6.525,
+            "restrictedWaitDays": 10.533333333333333
+          },
+          "paidOnlyDelay": 5.185430463576159,
+          "restrictedDelay": 4.27027027027027
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 1.3833333333333333,
+            "paidUnits": 40.40833333333333,
+            "approvedUnpaid": 0.041666666666666664,
+            "approvedUnpaidUnits": 1.525,
+            "reviewRounds": 4,
+            "submissionAttempts": 4,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 1.425,
+            "reservationDays": 0,
+            "available": 59.59166666666667,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 1.0833333333333333,
+            "paidWaitDays": 6.916666666666667,
+            "restrictedWaitDays": 10.125
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.10472972972973
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 1.7833333333333334,
+            "paidUnits": 49.983333333333334,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.883333333333334,
+            "submissionAttempts": 7,
+            "budgetDenials": 2.1166666666666667,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 1.7833333333333334,
+            "reservationDays": 690,
+            "available": 50.016666666666666,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.6833333333333333,
+            "paidWaitDays": 8.916666666666666,
+            "restrictedWaitDays": 16.008333333333333
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.489864864864865
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 13.5
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 5.472972972972973
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.35,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2,
+            "paidUnits": 56.21666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 5.491666666666666,
+            "submissionAttempts": 9.45,
+            "budgetDenials": 3.9583333333333335,
+            "retried": 2.45,
+            "cutoffDenials": 0.2,
+            "paymentAttempts": 2,
+            "reservationDays": 782.5416666666666,
+            "available": 43.78333333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.4666666666666667,
+            "paidWaitDays": 11.133333333333333,
+            "restrictedWaitDays": 15.2
+          },
+          "paidOnlyDelay": 5.566666666666666,
+          "restrictedDelay": 6.162162162162162
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.1666666666666665,
+            "paidUnits": 61.69166666666667,
+            "approvedUnpaid": 0.3,
+            "approvedUnpaidUnits": 10.125,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 2.466666666666667,
+            "reservationDays": 0,
+            "available": 38.30833333333333,
+            "potentialApprovals": 2.466666666666667,
+            "unfinishedPotentialApprovals": 0.3,
+            "paidWaitDays": 10.833333333333334,
+            "restrictedWaitDays": 13.5
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 5.472972972972973
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.283333333333333,
+            "paidUnits": 66.19166666666666,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3,
+            "submissionAttempts": 4,
+            "budgetDenials": 1,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 2.283333333333333,
+            "reservationDays": 436.625,
+            "available": 33.80833333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 3.05,
+            "paidWaitDays": 11.416666666666666,
+            "restrictedWaitDays": 22.341666666666665
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.1890625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.6333333333333333,
+            "paidUnits": 77.30833333333334,
+            "approvedUnpaid": 0.4083333333333333,
+            "approvedUnpaidUnits": 13.016666666666667,
+            "reviewRounds": 4,
+            "submissionAttempts": 4,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 3.0416666666666665,
+            "reservationDays": 0,
+            "available": 22.691666666666666,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.7,
+            "paidWaitDays": 13.166666666666666,
+            "restrictedWaitDays": 21.908333333333335
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.1078125
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 10,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 2.408333333333333,
+            "paidUnits": 70.35833333333333,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.158333333333333,
+            "submissionAttempts": 4.233333333333333,
+            "budgetDenials": 1.075,
+            "retried": 0.23333333333333334,
+            "cutoffDenials": 3.283333333333333,
+            "paymentAttempts": 2.408333333333333,
+            "reservationDays": 463.4166666666667,
+            "available": 29.641666666666666,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.925,
+            "paidWaitDays": 12.2,
+            "restrictedWaitDays": 22.341666666666665
+          },
+          "paidOnlyDelay": 5.0657439446366785,
+          "restrictedDelay": 4.1890625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 2.6333333333333333,
+            "paidUnits": 77.30833333333334,
+            "approvedUnpaid": 0.4083333333333333,
+            "approvedUnpaidUnits": 13.016666666666667,
+            "reviewRounds": 4,
+            "submissionAttempts": 4,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 3,
+            "paymentAttempts": 3.0416666666666665,
+            "reservationDays": 0,
+            "available": 22.691666666666666,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.7,
+            "paidWaitDays": 13.166666666666666,
+            "restrictedWaitDays": 21.908333333333335
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 4.1078125
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": false,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.0166666666666666,
+            "paidUnits": 84.23333333333333,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 3.9166666666666665,
+            "submissionAttempts": 7,
+            "budgetDenials": 3.0833333333333335,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 3.0166666666666666,
+            "reservationDays": 550.2916666666666,
+            "available": 15.766666666666667,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.316666666666667,
+            "paidWaitDays": 15.083333333333334,
+            "restrictedWaitDays": 37.63333333333333
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 7.05625
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 35.925
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.7359375
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "spacing": 3,
+      "duration": 5,
+      "approvalProbability": 0.75,
+      "deadline": 16,
+      "retry": true,
+      "replications": 120,
+      "outcomes": [
+        {
+          "mode": "reserve",
+          "mean": {
+            "paidCount": 3.1083333333333334,
+            "paidUnits": 88.21666666666667,
+            "approvedUnpaid": 0,
+            "approvedUnpaidUnits": 0,
+            "reviewRounds": 4.016666666666667,
+            "submissionAttempts": 8.041666666666666,
+            "budgetDenials": 4.025,
+            "retried": 1.0416666666666667,
+            "cutoffDenials": 0.10833333333333334,
+            "paymentAttempts": 3.1083333333333334,
+            "reservationDays": 571.9166666666666,
+            "available": 11.783333333333333,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.225,
+            "paidWaitDays": 16.75,
+            "restrictedWaitDays": 37.291666666666664
+          },
+          "paidOnlyDelay": 5.388739946380697,
+          "restrictedDelay": 6.9921875
+        },
+        {
+          "mode": "pay-check",
+          "mean": {
+            "paidCount": 3.1416666666666666,
+            "paidUnits": 89.41666666666667,
+            "approvedUnpaid": 2.191666666666667,
+            "approvedUnpaidUnits": 66.94166666666666,
+            "reviewRounds": 7,
+            "submissionAttempts": 7,
+            "budgetDenials": 0,
+            "retried": 0,
+            "cutoffDenials": 0,
+            "paymentAttempts": 5.333333333333333,
+            "reservationDays": 0,
+            "available": 10.583333333333334,
+            "potentialApprovals": 5.333333333333333,
+            "unfinishedPotentialApprovals": 2.191666666666667,
+            "paidWaitDays": 15.708333333333334,
+            "restrictedWaitDays": 35.925
+          },
+          "paidOnlyDelay": 5,
+          "restrictedDelay": 6.7359375
+        }
+      ]
+    }
+  ],
+  "seeds": [
+    20261202,
+    21876541,
+    8467703
+  ],
+  "initialBudgetUnits": 100
+}

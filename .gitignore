@@ -1,0 +1,37 @@
+# Dependencies and generated output
+node_modules/
+.npm-cache/
+.hardhat-local/
+artifacts/
+cache/
+coverage/
+/frontend/dist/
+/frontend/public/deployment.json
+/frontend/public/deployment.json.tmp
+
+# Local course materials and historical copies
+/report/
+/presentation/
+/backup-*/
+/docs/evidence/
+/.codeartsdoer/
+/.security/
+
+# Local configuration, credentials, and temporary files
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.log
+*.tmp
+*.timestamp-*.mjs
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
