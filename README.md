@@ -13,11 +13,6 @@
 | `experiments/` | 实验脚本、合成样本、结果汇总和图表 |
 | `docs/` | 治理与参数说明、部署验收和实验报告 |
 
-## 课程材料
-
-- [课程论文（PDF）](course-materials/互联网金融课程论文.pdf)
-- [课程报告汇报（PPTX）](course-materials/课程报告汇报.pptx)
-
 ## Docker 启动
 
 开启 Docker Desktop 或 Docker Engine，在项目根目录执行：
