@@ -3,11 +3,11 @@ param(
   [ValidateRange(1024,65535)][int]$RpcPort = 18545,
   [switch]$FreshBuild,
   [switch]$KeepRunning,
-  [string]$LogFile = 'docs/evidence/v3-docker-acceptance.log'
+  [string]$LogFile = 'docs/evidence/docker-acceptance.log'
 )
 
 $ErrorActionPreference = 'Stop'
-$project = 'crowdfunding-v3-check-' + (Get-Date -Format 'yyyyMMddHHmmss')
+$project = 'crowdfunding-check-' + (Get-Date -Format 'yyyyMMddHHmmss')
 $originalWeb = $env:DAPP_PORT
 $originalRpc = $env:RPC_PORT
 $env:DAPP_PORT = [string]$WebPort
@@ -19,7 +19,7 @@ Push-Location (Split-Path -Parent $PSScriptRoot)
 try {
   $LogFile = [IO.Path]::GetFullPath($LogFile, (Get-Location).Path)
   New-Item -ItemType Directory -Force -Path (Split-Path -Parent $LogFile) | Out-Null
-  Set-Content -LiteralPath $LogFile -Encoding utf8 -Value "V3 Docker acceptance $project $(Get-Date -Format o) web=$WebPort rpc=$RpcPort"
+  Set-Content -LiteralPath $LogFile -Encoding utf8 -Value "Docker acceptance $project $(Get-Date -Format o) web=$WebPort rpc=$RpcPort"
   function Record([string]$Message) {
     Add-Content -LiteralPath $LogFile -Value $Message -Encoding utf8
     Write-Host $Message

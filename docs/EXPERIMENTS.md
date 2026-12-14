@@ -49,9 +49,9 @@ A 为总权重绝对多数，B 为参与率与参与者赞成率双门槛，C �
 - [七组场景链上核验](../experiments/results/voting-chain.json)
 - [批量仿真数据](../experiments/results/voting-simulation.json)
 
-## V2 固定种子扩展
+## 基线固定种子扩展
 
-运行 npm run experiment:v2。结果位于 experiments/results-v2。samples.csv 保存原始权重计票、投票向量、标签与金额；simulation.json 保存参数、结构矩阵与 90 个参数组合；budget.json 保存链上原型交易 Gas 和提交顺序。前端研究页读取由同一脚本生成的汇总副本。
+运行 npm run experiment:baseline。结果位于 experiments/baseline-results。samples.csv 保存原始权重计票、投票向量、标签与金额；simulation.json 保存参数、结构矩阵与 90 个参数组合；budget.json 保存链上原型交易 Gas 和提交顺序。前端研究页读取由同一脚本生成的汇总副本。
 
 54,000 条按四种名义结构、3 个地址规模（5／15／40）、5 类行为、3 种参与倾向（.35／.65／.90）和 3 种赞成偏移（−.10／0／+.10）分层，每格 100 条。总权重 10,000 基点。除均匀组外名义首地址占比为 25%、45%、60%；其余均分并分配整数尾差。“表决权集中且大额偏向”情景额外将首地址下限设为 45%，实际占比、HHI 和前一／二地址独立批准能力逐格保留。该情景混合了出资结构与行为，判断结构差异时可单独查阅输入参数。参与由固定概率与情景系数生成，赞成概率取决于标签、判断能力、行为偏移、地址位置。合理性标签是假设值，没有真实项目标注。
 

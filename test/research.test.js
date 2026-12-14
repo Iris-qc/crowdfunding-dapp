@@ -1,8 +1,8 @@
 const assert = require("node:assert/strict");
-const { passes, costIntervals } = require("../experiments/v3-voting");
-const { simulate } = require("../experiments/v3-budget");
+const { passes, costIntervals } = require("../experiments/voting-analysis");
+const { simulate } = require("../experiments/dynamic-budget");
 
-describe("V3 研究数据处理", function () {
+describe("研究数据处理", function () {
   it("基点处理严格多数、第三门槛冗余边界和默认集合", function () {
     const dual = { Q: 5000, S: 5000, A: 0 };
     const triple = { ...dual, A: 4000 };

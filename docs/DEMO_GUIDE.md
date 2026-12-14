@@ -1,4 +1,4 @@
-# V2 课堂演示
+# 基线课堂演示
 
 1. 在三个终端分别运行 npm run chain、npm run demo、npm run dev。浏览 http://127.0.0.1:5173。默认 MetaMask 使用 127.0.0.1:8545、链 ID 31337。只导入本地 Hardhat 输出的测试账户，不使用正常钱包密钥。
 2. 无扩展时可在启动 Vite 前设置 PowerShell 环境变量 `$env:VITE_LOCAL_DEMO='1'`。页面会提供本机账户选择与“一天”时间推进。功能只对回环页面、链 ID 31337、Hardhat 服务启用。退出教学模式后回到 MetaMask。

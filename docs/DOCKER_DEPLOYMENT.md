@@ -20,4 +20,4 @@ docker compose up -d --wait
 docker compose down
 ```
 
-用 PowerShell 7 执行 `pwsh -File scripts/accept-docker.ps1 -FreshBuild` 可重做隔离容器验收。验收使用独立 Compose 项目与 15173、18545 本机端口，包含实链交易、停止后启动以及 down/up。使用 `-KeepRunning` 保留最后一次演示部署。验收默认输出到 `docs/evidence/v3-docker-acceptance.log`，目录不存在时由脚本创建。默认项目与端口继续按上方 Compose 命令使用。
+用 PowerShell 7 执行 `pwsh -File scripts/accept-docker.ps1 -FreshBuild` 可重做隔离容器验收。验收使用独立 Compose 项目与 15173、18545 本机端口，包含实链交易、停止后启动以及 down/up。使用 `-KeepRunning` 保留最后一次演示部署。验收默认输出到 `docs/evidence/docker-acceptance.log`，目录不存在时由脚本创建。默认项目与端口继续按上方 Compose 命令使用。

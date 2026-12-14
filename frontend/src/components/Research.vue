@@ -1,8 +1,8 @@
 <script setup>
 import { computed, ref } from "vue";
-import research from "../research-v3.generated.json";
-import costFigure from "../../../experiments/results-v3/historical-costs.svg";
-import parameterFigure from "../../../experiments/results-v3/parameter-tradeoffs.svg";
+import research from "../research-study.generated.json";
+import costFigure from "../../../experiments/study-results/historical-costs.svg";
+import parameterFigure from "../../../experiments/study-results/parameter-tradeoffs.svg";
 const { historical, voting, budget } = research;
 const scenario = ref(voting.groups[0].id);
 const active = computed(() => voting.groups.find(row => row.id === scenario.value));
@@ -21,10 +21,10 @@ const costLabel = interval => {
 <template>
   <section class="pagehead"><div><h1>研究实验</h1><p>比较相同选票下的授权错误，以及预算预留对按时交付的影响。</p></div></section>
   <section class="panel">
-    <h2>V2 原始样本复算</h2>
+    <h2>初始模拟样本复算</h2>
     <p>{{ units(historical.samples) }} 条历史合成样本。相对双门槛，默认三门槛少批准 {{ historical.switches.B_minus_C.bad }} 笔不合理申请，同时少批准 {{ historical.switches.B_minus_C.good }} 笔合理申请。</p>
     <p class="muted">图中 r 为错误批准的单位成本与错误拒绝的单位成本之比。历史样本的单位错误成本不代表真实收益或损失。</p>
-    <img class="research-chart" :src="costFigure" alt="V2 原始样本下三种机制的单位错误成本曲线，默认三门槛没有最低成本区间">
+    <img class="research-chart" :src="costFigure" alt="初始模拟样本下三种机制的单位错误成本曲线，默认三门槛没有最低成本区间">
   </section>
   <section class="panel">
     <h2>受控投票情景</h2>

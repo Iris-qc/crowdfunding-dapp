@@ -14,8 +14,8 @@
     "preview": "vite preview frontend --configLoader native",
     "experiment": "hardhat run experiments/run.js",
     "smoke": "node scripts/frontend-smoke.mjs",
-    "experiment:v2": "node experiments/run-v2.js",
-    "experiment:v3": "node experiments/run-v3.js",
+    "experiment:baseline": "node experiments/run-baseline.js",
+    "experiment:study": "node experiments/run-study.js",
     "demo:reset": "hardhat run scripts/demo-reset.js --network localhost"
   },
   "dependencies": {

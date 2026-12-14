@@ -1,6 +1,6 @@
 # Docker 实际验收
 
-验收日期为 2026 年 12 月 2 日，Docker Engine 29.7.2，Compose v5.5.1。执行目录为项目根目录。验收项目 `crowdfunding-v3-check-20261202145835` 使用本机独立端口 15173、18545，保留其它 Compose 项目。
+验收日期为 2026 年 12 月 2 日，Docker Engine 29.7.2，Compose v5.5.1。执行目录为项目根目录。验收使用本机独立端口 15173、18545，保留其它 Compose 项目。
 
 ```powershell
 pwsh -File scripts/accept-docker.ps1 -FreshBuild -KeepRunning
@@ -29,4 +29,4 @@ pwsh -File scripts/accept-docker.ps1 -FreshBuild -KeepRunning
 
 原始构建日志保留在验收主机。复验脚本会重新生成运行日志。
 
-[部署说明](DOCKER_DEPLOYMENT.md) · [真实 MetaMask 手测清单](V3_TEST_REPORT.md)
+[部署说明](DOCKER_DEPLOYMENT.md) · [真实 MetaMask 手测清单](SYSTEM_TEST_REPORT.md)

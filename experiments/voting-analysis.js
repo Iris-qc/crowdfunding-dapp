@@ -90,7 +90,7 @@ function comparisons(rows) {
 }
 
 function historical(root) {
-  const dir = path.join(root, "experiments/results-v2");
+  const dir = path.join(root, "experiments/baseline-results");
   const source = fs.readFileSync(path.join(dir, "samples.csv"));
   const summary = JSON.parse(fs.readFileSync(path.join(dir, "simulation.json"), "utf8"));
   const actual = new Map();
@@ -124,7 +124,7 @@ function historical(root) {
     assert.deepEqual([recalculated.TP, recalculated.FP], [scan.good, scan.bad]);
   }
   return {
-    ...result, source: "experiments/results-v2/samples.csv", sha256: createHash("sha256").update(source).digest("hex"),
+    ...result, source: "experiments/baseline-results/samples.csv", sha256: createHash("sha256").update(source).digest("hex"),
     seed: summary.seed, checkedScanSettings: summary.scan.length,
     actualWeights: [...actual].map(([key, count]) => {
       const [nominal, behavior, maximum] = key.split("/");

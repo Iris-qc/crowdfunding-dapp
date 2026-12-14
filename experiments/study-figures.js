@@ -53,7 +53,7 @@ function costs(history) {
   const ceiling = Math.ceil(Math.max(...rates.map(row => row.FN + maxRatio * row.FP)) / 1000) * 1000;
   const x = ratio => left + (right - left) * ratio / maxRatio;
   const y = cost => bottom - (bottom - top) * (cost - floor) / (ceiling - floor);
-  let marks = text(36, 48, "V2 原始样本的单位错误成本比较", 28) + text(36, 78, "54,000 条合成样本 · L/CFN = FN + r × FP · 曲线交点允许并列", 16);
+  let marks = text(36, 48, "初始模拟样本的单位错误成本比较", 28) + text(36, 78, "54,000 条合成样本 · L/CFN = FN + r × FP · 曲线交点允许并列", 16);
   for (let tick = 0; tick <= 4; tick++) {
     const cost = floor + (ceiling - floor) * tick / 4;
     marks += line(left, y(cost), right, y(cost), "#e0e6ed");

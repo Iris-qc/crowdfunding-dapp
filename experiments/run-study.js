@@ -1,11 +1,11 @@
 const fs = require("node:fs");
 const path = require("node:path");
-const voting = require("./v3-voting");
-const budget = require("./v3-budget");
-const figures = require("./v3-figures");
+const voting = require("./voting-analysis");
+const budget = require("./dynamic-budget");
+const figures = require("./study-figures");
 
 const root = path.join(__dirname, "..");
-const out = path.join(__dirname, "results-v3");
+const out = path.join(__dirname, "study-results");
 fs.mkdirSync(out, { recursive: true });
 const history = voting.historical(root);
 const controlled = voting.simulate(out);
@@ -27,6 +27,6 @@ const research = {
     groups: dynamic.groups,
   },
 };
-write(path.join(root, "frontend/src/research-v3.generated.json"), research);
+write(path.join(root, "frontend/src/research-study.generated.json"), research);
 console.table(history.mechanisms.map(({ id, TP, FP, FN, fpAmount, fnAmount }) => ({ id, TP, FP, FN, fpAmount, fnAmount })));
 console.log(JSON.stringify({ switches: history.switches, costs: history.costs, votingSamples: controlled.sampleCount, budgetReplications: budgetSamples.length }, null, 2));

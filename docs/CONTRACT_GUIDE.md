@@ -23,7 +23,7 @@
 
 建议接着阅读 `state` 和 `thresholds`，再顺着 `createProposal → settleProposal → claimPayment` 查看三次账目变更，最后阅读 `finalizeProject → claimableRefund → claimRefund`。所有金额均以 Wei 记账。关键变动有具名事件和索引字段。两个领取入口共用重入锁，外部转账失败时整笔交易回滚。测试夹具和实验基准合约由各自的脚本部署，业务工厂只部署 Crowdfunding。
 
-## V2 代码阅读顺序
+## 基线代码阅读顺序
 
 先看工厂 createProject 如何用 msg.sender 初始化不可替代的 creator。跟踪 4、3、3 ETH 的三个账户，contribution 中保存累计原始权重；contribute 最后一笔达目标后才写可用预算。createProposal 将一笔授权候选金额由可用转入预留。vote 拿的是原始贡献，无需再次支付权重；settleProposal 决定预留应转入待付还是退回可用。claimPayment 只允许指定收款地址在领取时移动待付款，再发出外部调用。
 

@@ -53,7 +53,7 @@ async function compare(amounts, early) {
 async function main() {
   const scenarios=[];
   for(const sequence of sequences)scenarios.push({sequence, groups:[await compare(sequence,true),await compare(sequence,false)]});
-  const dir=path.join(__dirname,"results-v2");
+  const dir=path.join(__dirname,"baseline-results");
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(path.join(dir,"budget.json"),JSON.stringify({budgetWei:100,scenarios,
     note:"BudgetModel 原型，对照只改变预留时点。三票为每笔审批的固定模拟量。Gas 为通过的链上交易回执；拒绝估算不发交易。"},null,2)+"\n");

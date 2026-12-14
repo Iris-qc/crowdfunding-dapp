@@ -37,7 +37,7 @@ function record(group,y,n,right,voters,count,amount) {
   });
 }
 function main() {
-  const out=path.join(__dirname,"results-v2");fs.mkdirSync(out,{recursive:true});
+  const out=path.join(__dirname,"baseline-results");fs.mkdirSync(out,{recursive:true});
   const sample=[], quota=[];
   const scan=[];
   for(const Q of [3000,4000,5000,6000,7000,8000])

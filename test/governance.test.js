@@ -13,7 +13,7 @@ async function setup(weights = [40n, 30n, 30n], duration = 10 * DAY, terms = DEF
   const voters = [alice, bob, carol];
   const block = await ethers.provider.getBlock("latest");
   const factory = await ethers.deployContract("CrowdfundingFactory");
-  const config = { name: "治理测试", description: "V2.0", target: weights.reduce((a,b)=>a+b,0n),
+  const config = { name: "治理测试", description: "本地治理测试", target: weights.reduce((a,b)=>a+b,0n),
     fundingDeadline: block.timestamp + DAY, usageDeadline: block.timestamp + duration, terms };
   await factory.createProject(config);
   const project = await ethers.getContractAt("Crowdfunding", await factory.projects(0));
@@ -49,7 +49,7 @@ async function invariant(project, voters) {
 
 const fails = (fn,error) => assert.rejects(fn,new RegExp(error));
 
-describe("V2 集体终止与治理参数", function () {
+describe("基线集体终止与治理参数", function () {
   it("仅实际出资人发起、单案、一次投票及到期结算", async function () {
     const {project, voters:[a,b], visitor} = await setup();
     await fails(()=>project.connect(visitor).createTermination("停滞"),"Unauthorized");
@@ -189,7 +189,7 @@ describe("V2 集体终止与治理参数", function () {
 });
 
 
-describe("V2 动态安全回归", function () {
+describe("基线动态安全回归", function () {
   it("收款回调内重复领取被阻止且账本仅扣减一次", async function () {
     const {project,voters,visitor} = await setup();
     const receiver = await ethers.deployContract("ReentryProbe");

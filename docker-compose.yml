@@ -1,7 +1,7 @@
-name: crowdfunding-dapp-v3
+name: crowdfunding-dapp
 
 x-app: &app
-  image: crowdfunding-dapp:v3
+  image: crowdfunding-dapp:local
   build:
     context: .
     args:
